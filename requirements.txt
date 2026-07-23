@@ -1,0 +1,5 @@
+torch
+transformers
+datasets
+safetensors
+triton>=3.0
